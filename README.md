@@ -12,7 +12,7 @@ pip3 install -r requirements.txt
 ```
 conda install pytorch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0 pytorch-cuda=11.7 -c pytorch -c nvidia
 ```
-
+5. Download the pretrained [CLN](https://ucla.box.com/s/3x6g4xbyli9m0m0qr0rg9pc1096hgcgf) and [CondConv](https://ucla.box.com/s/ylvaj0ffs5gcay2nsz52ostt8ee3hhm7) best_val.pt checkpoints, and place them under ./logs/1/ in their respective folders.
 
 
 
